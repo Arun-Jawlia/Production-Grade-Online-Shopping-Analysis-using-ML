@@ -1,0 +1,6 @@
+README.md
+setup.py
+online_shopping_intention.egg-info/PKG-INFO
+online_shopping_intention.egg-info/SOURCES.txt
+online_shopping_intention.egg-info/dependency_links.txt
+online_shopping_intention.egg-info/top_level.txt
